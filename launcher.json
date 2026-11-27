@@ -2,6 +2,7 @@
  "name": "ShiftCraft",
  "icon": "📅",
  "about": "Work schedules and shift plans",
+ "details": "A work schedule planner: build shift plans for a team, check who is available, and print or share the week. Calendar views and cards keep the plan easy to read.",
  "group": "Your account and everyday",
  "order": 50,
  "entry": "index.html",
